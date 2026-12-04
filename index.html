@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Operations software · KIROX · HACCP Manager Pro · AutoFleet Pro · Security Pro</title>
+<meta name="description" content="Software per ristoranti, delivery, concessionarie e aziende di vigilanza. Guarda le demo video e prenota una demo gratuita di 20 minuti.">
+<meta property="og:title" content="Operations software, built to run.">
+<meta property="og:description" content="KIROX Delivery · HACCP Manager Pro · AutoFleet Pro · Security Pro — demo video e demo gratuita di 20 minuti.">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/boul2g-code/boul2g-code.github.io@d8c21e08e43bad10e7774ae2fc14b5daa20eef1e/p/demo-security-en.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0F1B33;--bg2:#16233D;--card:#1A2946;--line:#24365A;--ink:#F6F4EE;--soft:#C8D0E1;--mut:#8D9AB5;--em:#34D399}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;
+ background-image:linear-gradient(var(--bg2) 1px,transparent 1px),linear-gradient(90deg,var(--bg2) 1px,transparent 1px);background-size:54px 54px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:rgba(15,27,51,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.brand{font-weight:800;letter-spacing:-.01em;font-size:17px;text-decoration:none}
+.brand span{color:var(--em)}
+.nl{display:flex;gap:18px;margin-left:auto;font-size:14px;color:var(--soft)}
+.nl a{text-decoration:none}.nl a:hover{color:var(--ink)}
+.lang{display:flex;gap:4px;margin-left:8px}
+.lang button{background:none;border:1px solid var(--line);color:var(--soft);font:600 12px Inter;padding:5px 8px;border-radius:7px;cursor:pointer}
+.lang button.on{background:var(--em);border-color:var(--em);color:#0F1B33}
+.btn{display:inline-block;background:var(--em);color:#0F1B33;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:12px;font-size:15px;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.sm{padding:9px 14px;font-size:13px;border-radius:10px}
+header{padding:90px 0 60px}
+.kick{display:inline-block;font-size:13px;font-weight:600;color:var(--em);border:1px solid #2a5a4b;background:#12302a;padding:6px 12px;border-radius:99px}
+h1{font-size:clamp(40px,6vw,72px);line-height:1.04;letter-spacing:-.03em;font-weight:800;margin:22px 0 18px;max-width:880px}
+h1 em{font-style:normal;color:var(--em)}
+.lead{font-size:19px;color:var(--soft);max-width:680px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:34px}
+.pill{font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px;color:#0F1B33}
+section{padding:54px 0}
+h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.02em;line-height:1.15;margin-bottom:10px}
+.sub{color:var(--soft);max-width:680px;margin-bottom:34px}
+.prod{display:grid;grid-template-columns:1.25fr 1fr;gap:34px;align-items:center;background:rgba(26,41,70,.82);border:1px solid var(--line);border-radius:22px;padding:26px;margin-bottom:26px}
+.prod:nth-child(even) .vid{order:2}
+.vid{position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:16/9;border:1px solid var(--line)}
+.vid video{width:100%;height:100%;display:block;object-fit:cover}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:5px 11px;border-radius:99px;color:#0F1B33;margin-bottom:12px}
+.prod h3{font-size:28px;letter-spacing:-.02em;line-height:1.15;margin-bottom:8px}
+.who{color:var(--em);font-weight:600;font-size:14px;margin-bottom:12px}
+.prod p{color:var(--soft)}
+.prod ul{list-style:none;margin:16px 0 20px}
+.prod li{padding:6px 0 6px 28px;position:relative;color:var(--ink)}
+.prod li:before{content:"";position:absolute;left:2px;top:11px;width:14px;height:14px;border-radius:50%;background:var(--c,var(--em))}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.status{font-size:12px;color:var(--mut)}
+.note{font-size:12px;color:var(--mut);margin-top:10px}
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:rgba(26,41,70,.82);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h4{font-size:19px;margin:6px 0}
+.card p{color:var(--soft);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.steps .card b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--em);color:#0F1B33;margin-bottom:8px}
+.final{text-align:center;background:linear-gradient(180deg,#143a33,#0F1B33);border:1px solid #2a5a4b;border-radius:24px;padding:54px 24px}
+.final p{color:var(--soft);max-width:600px;margin:10px auto 26px}
+footer{padding:40px 0 60px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+@media (max-width:860px){.prod{grid-template-columns:1fr}.prod:nth-child(even) .vid{order:0}.nl{display:none}.steps{grid-template-columns:1fr}header{padding:56px 0 36px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#">Operations software<span>.</span></a>
+  <div class="nl"><a href="#demo" data-t="navDemo"></a><a href="#how" data-t="navHow"></a><a href="#contact" data-t="navContact"></a></div>
+  <div class="lang"><button data-l="it">IT</button><button data-l="el">EL</button><button data-l="en">EN</button></div>
+</div></nav>
+
+<header><div class="wrap">
+  <span class="kick" data-t="kick"></span>
+  <h1 data-t="h1" data-html></h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cta"><a class="btn" href="#contact" data-t="ctaMain"></a><a class="btn ghost" href="#demo" data-t="ctaVideo"></a></div>
+  <div class="pills">
+    <span class="pill" style="background:#FF7A59">KIROX Delivery</span>
+    <span class="pill" style="background:#E8A33D">HACCP Manager Pro</span>
+    <span class="pill" style="background:#6366F1;color:#fff">AutoFleet Pro</span>
+    <span class="pill" style="background:#5BC48E">Security Pro</span>
+  </div>
+</div></header>
+
+<section id="demo"><div class="wrap">
+  <h2 data-t="demoH"></h2>
+  <p class="sub" data-t="demoSub"></p>
+  <div id="products"></div>
+  <p class="note" data-t="ill"></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-t="soonH"></h2>
+  <div class="soon">
+    <div class="card"><span class="tag" style="background:#38C7CE">KIROX Courier</span><h4 data-t="courierH"></h4><p data-t="courierP"></p></div>
+    <div class="card"><span class="tag" style="background:#C084FC">White-label</span><h4 data-t="wlH"></h4><p data-t="wlP"></p></div>
+    <div class="card"><span class="tag" style="background:#FFD666">CodeNest</span><h4 data-t="cnH"></h4><p data-t="cnP"></p><p style="margin-top:10px"><a href="https://getcodenest.com" target="_blank" rel="noopener">getcodenest.com →</a></p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2 data-t="howH"></h2>
+  <div class="steps">
+    <div class="card"><b>1</b><h4 data-t="s1H"></h4><p data-t="s1P"></p></div>
+    <div class="card"><b>2</b><h4 data-t="s2H"></h4><p data-t="s2P"></p></div>
+    <div class="card"><b>3</b><h4 data-t="s3H"></h4><p data-t="s3P"></p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="final">
+  <h2 data-t="finH"></h2>
+  <p data-t="finP"></p>
+  <div class="cta" style="justify-content:center">
+    <a class="btn" id="mail" href="#" data-t="finMail"></a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/christos-boulionis-11206589/" target="_blank" rel="noopener" data-t="finLi"></a>
+  </div>
+</div></div></section>
+
+<footer><div class="wrap">
+  <div>AXIOSOPS di Boulionis Christos · Ancona, Italia · <span data-t="foot"></span></div>
+  <div>KIROX · HACCP Manager Pro · AutoFleet Pro · Security Pro</div>
+</div></footer>
+
+<script>
+const T={
+ navDemo:{it:"Demo video",el:"Video demo",en:"Video demos"},
+ navHow:{it:"Come funziona",el:"Πώς δουλεύει",en:"How it works"},
+ navContact:{it:"Contatti",el:"Επικοινωνία",en:"Contact"},
+ kick:{it:"Software per piccole aziende in Italia e in Grecia",el:"Λογισμικό για μικρές επιχειρήσεις σε Ιταλία και Ελλάδα",en:"Software for small businesses in Italy and Greece"},
+ h1:{it:"Basta carta, Excel e WhatsApp.<br><em>Il lavoro su un solo schermo.</em>",el:"Τέλος το χαρτί, το Excel και το WhatsApp.<br><em>Όλη η δουλειά σε μία οθόνη.</em>",en:"No more paper, Excel and WhatsApp.<br><em>Your operations on one screen.</em>"},
+ lead:{it:"Software operativi per ristoranti e delivery, concessionarie di auto e aziende di vigilanza. Guarda le demo e prenota 20 minuti gratis: ti mostro come funziona sui tuoi casi reali.",
+       el:"Λογισμικό λειτουργίας για εστιατόρια και delivery, εκθέσεις αυτοκινήτων και εταιρείες security. Δες τα demo και κλείσε 20 λεπτά δωρεάν: σου δείχνω πώς δουλεύει στη δική σου επιχείρηση.",
+       en:"Operations software for restaurants and delivery, car dealers and security companies. Watch the demos and book 20 free minutes: I'll show you how it works on your real cases."},
+ ctaMain:{it:"Prenota una demo gratuita",el:"Κλείσε δωρεάν demo",en:"Book a free demo"},
+ ctaVideo:{it:"Guarda i video",el:"Δες τα video",en:"Watch the videos"},
+ demoH:{it:"Guarda ogni programma in 40 secondi",el:"Δες κάθε πρόγραμμα σε 40 δευτερόλεπτα",en:"See each product in 40 seconds"},
+ demoSub:{it:"Ogni video mostra la pagina reale del prodotto e le schermate principali con dati demo.",el:"Κάθε video δείχνει την πραγματική σελίδα του προϊόντος και τις βασικές οθόνες με demo δεδομένα.",en:"Each video shows the real product page and the main screens with demo data."},
+ ill:{it:"Le schermate interne nei video sono illustrative e usano dati demo, non dati di clienti reali.",el:"Οι εσωτερικές οθόνες στα video είναι ενδεικτικές, με demo δεδομένα και όχι δεδομένα πραγματικών πελατών.",en:"In-app screens in the videos are illustrative and use demo data, not real customer data."},
+ soonH:{it:"Anche disponibile",el:"Επίσης διαθέσιμα",en:"Also available"},
+ courierH:{it:"In sviluppo · cerchiamo aziende pilota",el:"Σε ανάπτυξη · ψάχνουμε πιλοτικές εταιρείες",en:"In development · looking for pilot companies"},
+ courierP:{it:"Ritiri, giri, etichette QR e tracking dei pacchi per corrieri ed e-commerce.",el:"Παραλαβές, δρομολόγια, ετικέτες QR και tracking δεμάτων για courier και e-shop.",en:"Pickups, routes, QR labels and parcel tracking for couriers and e-commerce."},
+ wlH:{it:"Il software col tuo marchio",el:"Το λογισμικό με το δικό σου brand",en:"The software under your brand"},
+ wlP:{it:"Licenza dei nostri prodotti con il tuo nome e logo, setup e supporto inclusi. Non vendiamo il codice sorgente.",el:"Άδεια χρήσης των προϊόντων μας με το δικό σου όνομα και λογότυπο, με εγκατάσταση και υποστήριξη. Δεν πουλάμε τον πηγαίο κώδικα.",en:"License our products under your name and logo, with setup and support. Source code is not sold."},
+ cnH:{it:"Guide per sviluppatori",el:"Οδηγοί για developers",en:"Guides for developers"},
+ cnP:{it:"Guide PDF pratiche su Supabase, Next.js e pagamenti.",el:"Πρακτικοί οδηγοί PDF για Supabase, Next.js και πληρωμές.",en:"Practical PDF guides on Supabase, Next.js and payments."},
+ howH:{it:"Come iniziamo",el:"Πώς ξεκινάμε",en:"How we start"},
+ s1H:{it:"Demo di 20 minuti",el:"Demo 20 λεπτών",en:"20-minute demo"},
+ s1P:{it:"Online, gratis. Vediamo insieme il programma sui tuoi casi.",el:"Online, δωρεάν. Βλέπουμε μαζί το πρόγραμμα στα δικά σου παραδείγματα.",en:"Online and free. We look at the product on your own cases."},
+ s2H:{it:"Prova sul campo",el:"Δοκιμή στην πράξη",en:"Try it for real"},
+ s2P:{it:"Configuro tutto io con i tuoi dati. Primo mese gratis dove previsto.",el:"Τα στήνω όλα εγώ με τα δικά σου δεδομένα. Πρώτος μήνας δωρεάν όπου ισχύει.",en:"I set everything up with your data. First month free where offered."},
+ s3H:{it:"Continui solo se ti serve",el:"Συνεχίζεις μόνο αν σου χρησιμεύει",en:"Continue only if it helps"},
+ s3P:{it:"Abbonamento mensile, senza vincoli. Supporto diretto dal fondatore.",el:"Μηνιαία συνδρομή, χωρίς δέσμευση. Υποστήριξη απευθείας από τον ιδρυτή.",en:"Monthly subscription, no lock-in. Direct support from the founder."},
+ finH:{it:"Ti mostro come funziona in 20 minuti",el:"Σου δείχνω πώς δουλεύει σε 20 λεπτά",en:"I'll show you how it works in 20 minutes"},
+ finP:{it:"Scrivimi quale programma ti interessa e quando sei libero. Rispondo io, Christos.",el:"Γράψε μου ποιο πρόγραμμα σε ενδιαφέρει και πότε είσαι διαθέσιμος. Απαντάω εγώ, ο Χρήστος.",en:"Tell me which product you're interested in and when you're free. I reply myself, Christos."},
+ finMail:{it:"Scrivimi per una demo",el:"Στείλε μου για demo",en:"Email me for a demo"},
+ finLi:{it:"Scrivimi su LinkedIn",el:"Μήνυμα στο LinkedIn",en:"Message me on LinkedIn"},
+ foot:{it:"Prezzi senza IVA (regime senza IVA)",el:"Τιμές χωρίς ΦΠΑ",en:"Prices without VAT"},
+};
+const P=[
+ {k:"kirox-delivery",n:"KIROX Delivery",c:"#FF7A59",link:"https://kirox.eu",
+  who:{it:"Per ristoranti e delivery locali",el:"Για εστιατόρια και τοπικό delivery",en:"For restaurants and local delivery"},
+  h:{it:"Dal locale alla porta, su un solo schermo",el:"Από το κατάστημα στην πόρτα, σε μία οθόνη",en:"From the store to the door, on one screen"},
+  f:{it:["Ordini online per il cliente","Tablet per la cucina e app per i rider","Control tower con GPS e assegnazioni"],el:["Online παραγγελίες για τον πελάτη","Tablet κουζίνας και app διανομέα","Control tower με GPS και αναθέσεις"],en:["Online ordering for customers","Kitchen tablet and rider app","Control tower with GPS and dispatch"]},
+  st:{it:"Pilot attivo a Salonicco",el:"Ενεργό pilot στη Θεσσαλονίκη",en:"Live pilot in Thessaloniki"}, mail:"DEMO DELIVERY"},
+ {k:"haccp",n:"HACCP Manager Pro",c:"#E8A33D",link:null,
+  who:{it:"Per ristoranti, bar e cucine",el:"Για εστιατόρια, καφέ και κουζίνες",en:"For restaurants, cafés and kitchens"},
+  h:{it:"Arriva il controllo. I registri sono pronti.",el:"Έρχεται έλεγχος. Τα αρχεία είναι έτοιμα.",en:"The inspector is coming. Your records are ready."},
+  f:{it:["Temperature e pulizie dal telefono","Azioni correttive con foto","Export per l'ispettore in un click"],el:["Θερμοκρασίες και καθαριότητα από το κινητό","Διορθωτικές ενέργειες με φωτογραφία","Εξαγωγή για τον ελεγκτή με ένα κλικ"],en:["Temperatures and cleaning from your phone","Corrective actions with photos","Export for the inspector in one click"]},
+  st:{it:"In fase pilota · cerchiamo locali per il test",el:"Σε πιλοτική φάση · ψάχνουμε καταστήματα για δοκιμή",en:"Pilot phase · looking for test venues"}, mail:"HACCP"},
+ {k:"autofleet",n:"AutoFleet Pro",c:"#6366F1",link:"https://autofleet-pro.vercel.app/landing",
+  who:{it:"Per concessionarie e commercianti di auto",el:"Για εκθέσεις και εμπόρους αυτοκινήτων",en:"For car dealers"},
+  h:{it:"Quali auto ti fanno perdere soldi?",el:"Ποια αυτοκίνητα σου τρώνε χρήματα;",en:"Which cars are costing you money?"},
+  f:{it:["Giorni in stock e alert dopo 90 giorni","Margine reale per ogni auto","PDF, CMR ed Excel in un click"],el:["Ημέρες στο στοκ και ειδοποίηση μετά τις 90","Πραγματικό περιθώριο για κάθε αυτοκίνητο","PDF, CMR και Excel με ένα κλικ"],en:["Days in stock and alerts after 90 days","Real margin for every car","PDF, CMR and Excel in one click"]},
+  st:{it:"Primo mese gratis · da €49/mese, prezzo fondatore €30 per i primi 10",el:"Πρώτος μήνας δωρεάν · από €49/μήνα, τιμή founder €30 για τους 10 πρώτους",en:"First month free · from €49/month, founder price €30 for the first 10"}, mail:"DEMO AUTOFLEET"},
+ {k:"security",n:"Security Pro",c:"#5BC48E",link:"https://securitypro-gr.vercel.app",
+  who:{it:"Per aziende di vigilanza e sicurezza",el:"Για εταιρείες security και φύλαξης",en:"For security and guarding companies"},
+  h:{it:"Ogni turno e ogni ronda, dimostrabili",el:"Κάθε βάρδια και κάθε περιπολία, αποδείξιμη",en:"Every shift and patrol, provable"},
+  f:{it:["Turni generati in automatico","App guardia con GPS e panic button","Portale cliente e report AI"],el:["Αυτόματο πρόγραμμα βαρδιών","App φύλακα με GPS και panic button","Πύλη πελάτη και AI αναφορές"],en:["Automatic shift scheduling","Guard app with GPS and panic button","Client portal and AI reports"]},
+  st:{it:"Prova gratuita",el:"Δωρεάν δοκιμή",en:"Free trial"}, mail:"DEMO SECURITY"},
+];
+const EMAIL="boul2g@gmail.com";
+function pick(){try{const s=localStorage.getItem("lang");if(s)return s}catch(e){}const n=(navigator.language||"it").slice(0,2);return ["it","el","en"].includes(n)?n:"en"}
+function render(l){
+ document.documentElement.lang=l;
+ document.querySelectorAll("[data-t]").forEach(e=>{const v=T[e.dataset.t][l];if(e.hasAttribute("data-html"))e.innerHTML=v;else e.textContent=v});
+ document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
+ const sub={it:"Richiesta demo",el:"Αίτημα demo",en:"Demo request"}[l];
+ document.getElementById("mail").href=`mailto:${EMAIL}?subject=${encodeURIComponent(sub)}`;
+ const lab={it:"Prenota la demo",el:"Κλείσε demo",en:"Book the demo"}[l], live={it:"Vai al sito",el:"Δες το site",en:"Visit site"}[l];
+ document.getElementById("products").innerHTML=P.map(p=>`
+  <article class="prod" style="--c:${p.c}">
+   <div class="vid"><video controls muted playsinline preload="none" poster="https://cdn.jsdelivr.net/gh/boul2g-code/boul2g-code.github.io@d8c21e08e43bad10e7774ae2fc14b5daa20eef1e/p/demo-${p.k}-${l}.jpg" src="https://cdn.jsdelivr.net/gh/boul2g-code/boul2g-code.github.io@d8c21e08e43bad10e7774ae2fc14b5daa20eef1e/v/demo-${p.k}-${l}.mp4"></video></div>
+   <div><span class="tag" style="background:${p.c};${p.k==='autofleet'?'color:#fff':''}">${p.n}</span>
+    <div class="who">${p.who[l]}</div><h3>${p.h[l]}</h3>
+    <ul>${p.f[l].map(x=>`<li>${x}</li>`).join("")}</ul>
+    <div class="row"><a class="btn sm" href="mailto:${EMAIL}?subject=${encodeURIComponent(p.mail)}">${lab}</a>
+    ${p.link?`<a class="btn sm ghost" href="${p.link}" target="_blank" rel="noopener">${live} →</a>`:""}</div>
+    <p class="status" style="margin-top:12px">${p.st[l]}</p></div>
+  </article>`).join("");
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{try{localStorage.setItem("lang",b.dataset.l)}catch(e){}render(b.dataset.l)});
+render(pick());
+</script>
+</body>
+</html>
